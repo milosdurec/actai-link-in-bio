@@ -347,7 +347,6 @@ function DesktopNet({ accent }: { accent: string }) {
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: 4,
               cursor: 'pointer',
               textDecoration: 'none',
               color: 'var(--text)',
@@ -359,18 +358,6 @@ function DesktopNet({ accent }: { accent: string }) {
             }}
           >
             {n.icon}
-            <span
-              style={{
-                fontFamily: 'Inter, sans-serif',
-                fontSize: 10,
-                fontWeight: 500,
-                color: isActive ? ACID : 'var(--text-muted)',
-                letterSpacing: '0.05em',
-                transition: 'color 0.25s',
-              }}
-            >
-              {n.label}
-            </span>
           </motion.a>
         )
       })}
@@ -460,7 +447,6 @@ function MobileNet({ accent }: { accent: string }) {
                 flexDirection: 'column',
                 alignItems: 'center',
                 justifyContent: 'center',
-                gap: 4,
                 cursor: 'pointer',
                 textDecoration: 'none',
                 color: 'var(--text)',
@@ -469,17 +455,6 @@ function MobileNet({ accent }: { accent: string }) {
               }}
             >
               {n.icon}
-              <span
-                style={{
-                  fontFamily: 'Inter, sans-serif',
-                  fontSize: 10,
-                  fontWeight: 500,
-                  color: isActive ? ACID : 'var(--text-muted)',
-                  transition: 'color 0.25s',
-                }}
-              >
-                {n.label}
-              </span>
             </motion.a>
           )
         })}
