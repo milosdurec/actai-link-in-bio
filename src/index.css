@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root[data-theme='dark'] {
+  --bg: #0b1220;
+  --bg-gradient: radial-gradient(circle at 70% 20%, rgba(47, 107, 255, 0.15), transparent 65%);
+  --text: #ffffff;
+  --text-muted: #6b7280;
+  --accent-primary: #2f6bff;
+  --accent-acid: #39ff14;
+  --node-bg: #0b1220;
+  --node-border: #2f6bff;
+  --node-border-rgb: 47, 107, 255;
+  --line-opacity: 0.35;
+}
+
+:root[data-theme='light'] {
+  --bg: #f4f6fa;
+  --bg-gradient: radial-gradient(circle at 30% 30%, rgba(47, 107, 255, 0.08), transparent 60%);
+  --text: #0b1220;
+  --text-muted: #6b7280;
+  --accent-primary: #1a55e3;
+  --accent-acid: #39ff14;
+  --node-bg: #ffffff;
+  --node-border: #1a55e3;
+  --node-border-rgb: 26, 85, 227;
+  --line-opacity: 0.25;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
